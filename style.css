@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+}
+
+
+.box_Continer{
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.btn{
+
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    border-radius: 20%;
+    margin: 10px;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.red{
+    background-color: red;
+
+}
+
+.green{
+    background-color: green;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: black;
+}
+
+.highScore{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 100px;
+    align-content: center;
+    margin: auto;
+}
